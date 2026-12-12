@@ -38,4 +38,4 @@ A data-driven agricultural project providing rainfall insights and planting reco
 To grow as a Junior Data Analyst and use data-driven insights to support informed decision-making in public health, business and development.
 
 ## LinkedIn
-LinkedIn Capstone Project Post: To be added after publishing.
+[View my LinkedIn Capstone Project Post](https://lnkd.in/p/dJMmurCv)
